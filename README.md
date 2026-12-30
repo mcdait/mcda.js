@@ -6,29 +6,29 @@ A JavaScript based extension of the Python-based reference object based MCDA sof
 
 [![github](https://img.shields.io/badge/github-repo-000.svg?logo=github&labelColor=gray&color=blue)](https://github.com/mcdait/mcda.js)
 [![NPM Version](https://img.shields.io/npm/v/mcdajs)](https://www.npmjs.com/package/mcdajs)
-[![Static Badge](https://img.shields.io/badge/doi-10.1016/j.softx.2026.102896-blue)](https://doi.org/10.1016/j.softx.2026.102896)
+[![Static Badge](https://img.shields.io/badge/doi-10.1016/j.softx.2026.103229-blue)](https://doi.org/10.1016/j.softx.2026.103229)
 
 ## Citing MCDA.js
 
 If you use MCDA.js in your research, please cite the following paper:
 
-[Version [1.4]- [pyrepo-mcda - reference objects based MCDA software package]](https://doi.org/10.1016/j.softx.2026.102896)
+[Version [1.5]-[pyrepo-mcda - reference objects based MCDA software package]](https://doi.org/10.1016/j.softx.2026.103229)
 
-Or using Bitbtex:
+DOI: [https://doi.org/10.1016/j.softx.2026.103229](https://doi.org/10.1016/j.softx.2026.103229)
 
-DOI: [https://doi.org/10.1016/j.softx.2026.102896](https://doi.org/10.1016/j.softx.2026.102896)
+**BibTeX**
 
 ```bibtex
-@article{KARCZMARCZYK2026102896,
-title = {Version [1.4]- [pyrepo-mcda - reference objects based MCDA software package]},
+@article{KARCZMARCZYK2026103229,
+title = {Version [1.5]-[pyrepo-mcda - reference objects based MCDA software package]},
 journal = {SoftwareX},
-volume = {35},
-pages = {102896},
+volume = {36},
+pages = {103229},
 year = {2026},
 issn = {2352-7110},
-doi = {https://doi.org/10.1016/j.softx.2026.102896},
-url = {https://www.sciencedirect.com/science/article/pii/S2352711026003870},
-author = {Artur Karczmarczyk and Aleksandra Bączkiewicz and Jarosław Wątróbski and Wojciech Sałabun},
+doi = {10.1016/j.softx.2026.103229},
+url = {https://www.sciencedirect.com/science/article/pii/S2352711026007193},
+author = {Artur Karczmarczyk and Mikołaj Gałaszewski and Aleksandra Bączkiewicz and Jarosław Wątróbski and Wojciech Sałabun},
 keywords = {Multi-criteria decision analysis (MCDA), Strong sustainability paradigm (SSP), PROMETHEE II, Temporal decision analysis, Decision support systems (DSS), Python software}
 }
 ```
